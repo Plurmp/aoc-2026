@@ -1,0 +1,5 @@
+/target
+input*.txt
+.env
+main
+.git
