@@ -8,7 +8,7 @@ resolver = "3"
 
 [workspace.dependencies]
 divan = "0.1.7"
-glam = "0.30"
+glam = "0.34"
 itertools = "0.15.0"
 nom = "8.0.0"
 nom_locate = "5.0"
